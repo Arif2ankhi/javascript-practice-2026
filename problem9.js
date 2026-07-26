@@ -53,3 +53,4 @@ let evenNumbers = getEvenNumbers(arr);
 let sum = getSum(evenNumbers)
 console.log(evenNumbers);
 console.log('sum: =>', sum);
+console.log(sum);
