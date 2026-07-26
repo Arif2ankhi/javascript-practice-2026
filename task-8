@@ -1,0 +1,201 @@
+const price1= 50;
+const price2= 100;
+
+console.log(price1 == price2);
+console.log(price1 === price2);
+console.log(price1 != price2);
+console.log(price1 !== price2);
+console.log(price1 > price2);
+console.log(price1 < price2);
+console.log(price1 >= price2);
+console.log(price1 <= price2);
+
+const isRaining = true;
+
+if(isRaining ){
+    console.log('Take umbrella');
+}else{
+    console.log('Umbrella not required');
+}
+
+
+const stock = 0;
+
+if(stock == 0){
+    console.log('out odf stock');
+}
+
+let number = -8;
+if ( number > 0){
+    console.log('Number is positive');
+}else{
+    console.log('number is negative');
+}
+
+
+let  year = 1010; 
+
+if ( year % 4 === 0 ){
+    console.log('Its leap year');
+}else{
+    console.log('It is not a leap year');
+}
+
+const speed = 80;
+if(speed >= 80){
+    console.log('overspeed');
+}else{
+    console.log('normal speed');
+}
+
+const age = 1;
+const hasTicket = false;
+if (age >= 18 && hasTicket){
+    console.log('entry allowed');
+}else{
+    console.log(' entry not allowed');
+}
+
+const isWeekend = true;
+const isHoliday = false;
+
+if (isWeekend || isHoliday){
+    console.log('no work today');
+}else{
+    console.log('you have to work');
+}
+
+const userName = 'admin';
+const password = 'pa55word';
+
+const inputUsername = 'admin';
+const inputPassword = 'pa55word';
+
+if (userName === inputUsername && password === inputPassword){
+    console.log('Login successful');
+}
+
+
+const marks = 65;
+
+if( marks >= 80){
+    console.log('Grade A+');
+}
+else if( marks >= 70 && marks <= 79){
+    console.log('Grade B+');
+}
+else if( marks >= 60 && marks <= 69){
+    console.log('Grade C+');
+}
+else if( marks >= 50 && marks <= 59){
+    console.log('Grade D+');
+}
+else{
+    console.log('Grade F+');
+}
+
+
+const wight = 95;
+
+
+if( wight >= 80){
+    console.log('Grade A+');
+}
+else if( wight >= 70 && wight <= 79){
+    console.log('Obese');
+}
+else if( wight >= 60 && wight <= 69){
+    console.log('Overweight');
+}
+else if( wight >= 50 && wight <= 59){
+    console.log('normal');
+}
+else{
+    console.log('Underweight');
+}
+
+
+const month = 4;
+
+if(month === 12 || month === 1 || month ===2 ){
+    console.log('Winter');
+}else if ( month >= 2 && month <= 5){
+    console.log('Summer');
+}
+else if ( month >= 6 && month <= 9){
+    console.log('Monsoon');
+}
+else if ( month >= 10 && month <= 11){
+    console.log('Autumn');
+}
+else  {
+    console.log('No season detected ');
+}
+
+
+const isLoogedIn = true;
+const isAdmin = false;
+
+if(isLoogedIn){
+    if(isAdmin){
+        console.log('Admin Dashboard');
+    }else{
+        console.log('User Dashbboard');
+    }
+    
+}else{
+    console.log('Please login');
+}
+
+
+// even or odd number 
+
+const num = 12;
+const result = (num % 2 === 0) ? 'even' : 'odd'  ;
+console.log(result);
+
+
+const boyos = 28;
+
+const determine = (boyos >= 18) ? 'adult' : 'minor';
+console.log(determine);
+
+
+const price = 209;
+
+const value = ( price > 1000) ? 'expensive' : 'affordable';
+console.log(value);
+
+const hasPermission = false;
+
+if(hasPermission){
+    console.log('Access denied');
+}else{
+    console.log('please enter ');
+}
+
+const isOnline = false;
+if(!isOnline){
+    console.log('User id OffLine');
+}
+
+const cartTotal = 1200;
+const isMember = true;
+
+let finalPrice = cartTotal;
+let discountRate = 0;
+
+if (cartTotal > 1000 && isMember) {
+  discountRate = 0.20;
+  console.log("20% discount applied!");
+} 
+
+else if (cartTotal > 1000) {
+  discountRate = 0.10;
+  console.log("10% discount applied!");
+} 
+
+else {
+  discountRate = 0;
+  console.log("No discount applied.");
+}

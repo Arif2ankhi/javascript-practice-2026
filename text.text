@@ -1,0 +1,24 @@
+for (let i = 1 ; i <= 100 ; i++){
+    console.log(I);
+}
+
+
+
+const fruit = ['apple', 'banana', 'coconut', 'mango', 'papaya', 'grape', 'watermelon']
+
+const players = ['abul', 'milon', 'apu', 'topu', 'habu', 'jony', 'tony']
+
+const friends = ['abul', 'milon', 'apu', 'topu', 'habu', 'jony', 'tony']
+
+
+
+const numbers = [2, 4, 6, 7, 8, 12, 14, 56]
+
+
+person : [
+    name: 'sakib',
+    age: 22'
+    location:'dhaka,
+    school:' dhanmondi boys',
+    group: 'science'
+]
